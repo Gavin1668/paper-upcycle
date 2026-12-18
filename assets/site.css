@@ -53,6 +53,7 @@ section{padding:30px 0 6px}
 .spec b{color:#8b7355;font-weight:600}
 
 /* 路线表 */
+.tblwrap{max-width:100%}
 .tbl{width:100%;border-collapse:collapse;font-size:13.2px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .tbl th,.tbl td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
 .tbl th{background:var(--accent-soft);color:var(--accent-ink);font-size:12px;letter-spacing:.04em;font-weight:700}
@@ -93,6 +94,8 @@ footer a{color:var(--accent-ink);border-bottom:1px solid #e9cf95}
   .top-in{height:auto;padding:10px 0;flex-wrap:wrap}
   nav.main{width:100%}
   .tbl{font-size:12.4px}
+  .tblwrap{margin:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tblwrap .tbl{min-width:540px}
 }
 @media(prefers-color-scheme:dark){
   :root{--bg:#14161b;--card:#1b1f26;--ink:#e9e6df;--sub:#9aa2ad;--line:#2b313a;--accent:#f0b233;--accent-ink:#f0c25a;--accent-soft:#2a2418;--green:#8fbf9a;--green-soft:#1e2a22;--red:#e08c7e;--red-soft:#2b1d1a;--blue:#9dc1e8;--blue-soft:#1a2430}
